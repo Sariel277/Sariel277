@@ -7,9 +7,9 @@
 </div>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Python-learning-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python — learning">
-  <img src="https://img.shields.io/badge/Git-version_control-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white" alt="Git — version control">
-  <img src="https://img.shields.io/badge/GitHub-my_workspace-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub — my workspace">
+  <img src="https://raw.githubusercontent.com/Sariel277/Sariel277/main/assets/badges/badge-python.svg" alt="Python — learning">
+  <img src="https://raw.githubusercontent.com/Sariel277/Sariel277/main/assets/badges/badge-git.svg" alt="Git — version control">
+  <img src="https://raw.githubusercontent.com/Sariel277/Sariel277/main/assets/badges/badge-github.svg" alt="GitHub — my workspace">
 </div>
 
 ## $ whoami
@@ -49,8 +49,8 @@ def keep_building():
 ## $ ./connect.sh
 
 <p align="center">
-  <a href="https://github.com/Sariel277?tab=repositories"><img src="https://img.shields.io/badge/Explore-my_repositories-0EA5E9?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories"></a>
-  <a href="https://github.com/Sariel277"><img src="https://img.shields.io/badge/Follow-Sariel277-8B5CF6?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Follow Sariel277 on GitHub"></a>
+  <a href="https://github.com/Sariel277?tab=repositories"><img src="https://raw.githubusercontent.com/Sariel277/Sariel277/main/assets/badges/badge-explore.svg" alt="Explore my repositories"></a>
+  <a href="https://github.com/Sariel277"><img src="https://raw.githubusercontent.com/Sariel277/Sariel277/main/assets/badges/badge-follow.svg" alt="Follow Sariel277 on GitHub"></a>
 </p>
 
 <div align="center">
