@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="480" viewBox="0 0 1280 480" role="img" aria-labelledby="heroTitle heroDesc">
+  <title id="heroTitle">Sariel277 — developer terminal</title>
+  <desc id="heroDesc">A dark terminal window introducing Sariel277 as a Python learner, problem solver and builder. Stay curious. Keep building. Share what you learn.</desc>
+  <defs>
+    <linearGradient id="bg" x1="1" y1="1" x2="1279" y2="479" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#07111F"/>
+      <stop offset="0.52" stop-color="#0B1730"/>
+      <stop offset="1" stop-color="#19133D"/>
+    </linearGradient>
+    <linearGradient id="frameStroke" x1="1" y1="1" x2="1279" y2="479" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#38BDF8" stop-opacity="0.48"/>
+      <stop offset="0.5" stop-color="#818CF8" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity="0.46"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="1" y1="0" x2="1279" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="0.5" stop-color="#818CF8"/>
+      <stop offset="1" stop-color="#E879F9"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="108" y1="0" x2="488" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#67E8F9"/>
+      <stop offset="0.5" stop-color="#A5B4FC"/>
+      <stop offset="1" stop-color="#F0ABFC"/>
+    </linearGradient>
+    <linearGradient id="decoGrad" x1="868" y1="190" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#C084FC"/>
+    </linearGradient>
+    <radialGradient id="haloCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22D3EE" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloViolet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8B5CF6" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="haloPink" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#EC4899" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="#7DD3FC" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <filter id="terminalShadow" x="-10%" y="-15%" width="120%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#020617" flood-opacity="0.55"/>
+    </filter>
+    <clipPath id="frameClip">
+      <rect x="1" y="1" width="1278" height="478" rx="27"/>
+    </clipPath>
+  </defs>
+
+  <rect x="1" y="1" width="1278" height="478" rx="27" fill="url(#bg)"/>
+  <g clip-path="url(#frameClip)">
+    <circle cx="1080" cy="42" r="330" fill="url(#haloCyan)"/>
+    <circle cx="132" cy="470" r="360" fill="url(#haloViolet)"/>
+    <circle cx="1228" cy="428" r="180" fill="url(#haloPink)"/>
+    <rect x="1" y="1" width="1278" height="478" fill="url(#grid)"/>
+    <rect x="1" y="1" width="1278" height="3" fill="url(#topAccent)"/>
+
+    <g filter="url(#terminalShadow)">
+      <rect x="68" y="62" width="1144" height="356" rx="20" fill="#091326"/>
+    </g>
+    <rect x="68.75" y="62.75" width="1142.5" height="354.5" rx="19.25" fill="none" stroke="#29405F" stroke-width="1.5"/>
+    <path d="M 88 62 H 1192 Q 1212 62 1212 82 V 112 H 68 V 82 Q 68 62 88 62 Z" fill="#101D38"/>
+    <line x1="68" y1="112.75" x2="1212" y2="112.75" stroke="#223653" stroke-width="1.5"/>
+
+    <g>
+      <circle cx="98" cy="87" r="7" fill="#FF5F57"/>
+      <circle cx="124" cy="87" r="7" fill="#FEBC2E"/>
+      <circle cx="150" cy="87" r="7" fill="#28C840"/>
+      <text x="640" y="94" text-anchor="middle" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="19" fill="#8EA9D0" letter-spacing="0.6">sariel277@github — ~/profile</text>
+      <text x="1182" y="94" text-anchor="end" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="16" fill="#5F7A9F" letter-spacing="1">UTF-8</text>
+    </g>
+
+    <g font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace">
+      <text x="108" y="169" font-size="23" font-weight="500" fill="#F8FAFC"><tspan fill="#22D3EE">sariel277</tspan><tspan fill="#6F86A6">@</tspan><tspan fill="#22D3EE">github</tspan><tspan fill="#6F86A6">:</tspan><tspan fill="#A78BFA">~</tspan><tspan fill="#6F86A6">$</tspan><tspan> whoami</tspan></text>
+
+      <text x="106" y="248" font-size="72" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1.5">Sariel277</text>
+
+      <text x="108" y="297" font-size="25" font-weight="500"><tspan fill="#67E8F9">Python learner</tspan><tspan fill="#617896">  /  </tspan><tspan fill="#C4B5FD">problem solver</tspan><tspan fill="#617896">  /  </tspan><tspan fill="#F9A8D4">builder</tspan></text>
+
+      <text x="108" y="355" font-size="23" font-weight="500" fill="#F8FAFC"><tspan fill="#22D3EE">sariel277</tspan><tspan fill="#6F86A6">@</tspan><tspan fill="#22D3EE">github</tspan><tspan fill="#6F86A6">:</tspan><tspan fill="#A78BFA">~</tspan><tspan fill="#6F86A6">$</tspan><tspan> cat mission.txt</tspan></text>
+
+      <text x="108" y="399" font-size="25" fill="#E2E8F0">Stay curious. Keep building. Share what you learn. <tspan class="cursor" fill="#22D3EE">█</tspan></text>
+    </g>
+
+    <text x="1196" y="302" text-anchor="end" aria-hidden="true" font-family="'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace" font-size="128" font-weight="900" letter-spacing="-8" fill="url(#decoGrad)" opacity="0.18">&lt;/&gt;</text>
+  </g>
+  <rect x="1.25" y="1.25" width="1277.5" height="477.5" rx="26.75" fill="none" stroke="url(#frameStroke)" stroke-width="1.5"/>
+
+  <style>
+    .cursor { animation: blink 1.15s steps(1, end) infinite; }
+    @keyframes blink { 0%, 50% { opacity: 1; } 51%, 100% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; opacity: 1; } }
+  </style>
+</svg>
